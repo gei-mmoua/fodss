@@ -1,0 +1,16 @@
+{
+  "title": "FODSS Sample Map",
+  "provider": "Esri",
+  "view": {
+    "center": [-121.4944, 38.5816],
+    "zoom": 10
+  },
+  "layers": [
+    {
+      "id": "streets",
+      "type": "tile",
+      "title": "Street Map",
+      "url": "https://services.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer"
+    }
+  ]
+}

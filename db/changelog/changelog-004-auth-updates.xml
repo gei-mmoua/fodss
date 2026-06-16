@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="004-add-auth-columns" author="fodss">
+        <addColumn tableName="SACCOUNTY_ACCESS_USER">
+            <column name="FAILED_ATTEMPTS" type="INT" defaultValueNumeric="0"/>
+            <column name="LOCKOUT_UNTIL" type="TIMESTAMP"/>
+            <column name="RESET_TOKEN" type="VARCHAR(255)"/>
+            <column name="RESET_TOKEN_EXPIRY" type="TIMESTAMP"/>
+        </addColumn>
+
+        <createTable tableName="SACCOUNTY_USER_ROLE">
+            <column name="ACCESS_USER_ID" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+            <column name="ACCESS_ROLE_ID" type="BIGINT">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+
+        <rollback>
+            <dropTable tableName="SACCOUNTY_USER_ROLE"/>
+            <dropColumn tableName="SACCOUNTY_ACCESS_USER" columnName="FAILED_ATTEMPTS"/>
+            <dropColumn tableName="SACCOUNTY_ACCESS_USER" columnName="LOCKOUT_UNTIL"/>
+            <dropColumn tableName="SACCOUNTY_ACCESS_USER" columnName="RESET_TOKEN"/>
+            <dropColumn tableName="SACCOUNTY_ACCESS_USER" columnName="RESET_TOKEN_EXPIRY"/>
+        </rollback>
+    </changeSet>
+
+</databaseChangeLog>

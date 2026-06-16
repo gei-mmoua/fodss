@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <!-- FODSS master changelog referencing original SQL schema files in docs/ (reference-only). -->
+
+    <changeSet id="saccounty-user-schema" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_USER_SCHEMA.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-agency" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_AGENCY.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-contact" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_CONTACT.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-incident-type" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_INCIDENT_TYPE_LOOKUP.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-incident" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_INCIDENT.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-document" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_DOCUMENT.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-node-xs" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_NODE_XS.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-node-xs-coord" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_NODE_XS_COORD.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-river-profile" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_RIVER_PROFILE.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-photo" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_PHOTO.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-highwater" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_HIGHWATER_MARKS.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-ccva-coefficient" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_CCVA_COEFFICIENT.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-equipment-lookup" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_EQUIPMENT_LOOKUP.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-eq-type-lookup" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_EQ_TYPE_LOOKUP.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-bridges" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_BRIDGES.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-critical-facility-types" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_CRITICAL_FACILITY_TYPE_LOOKUP.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <changeSet id="saccounty-critical-facility" author="fodss">
+        <sqlFile path="../../docs/SACCOUNTY_CRITICAL_FACILITY.sql" relativeToChangelogFile="false" splitStatements="true"/>
+    </changeSet>
+
+    <include file="changelog-003-map-config.xml" relativeToChangelogFile="true"/>
+    <include file="changelog-004-auth-updates.xml" relativeToChangelogFile="true"/>
+    <include file="changelog-005-gage-series.xml" relativeToChangelogFile="true"/>
+
+</databaseChangeLog>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="002-seed-equipment" author="fodss">
+        <comment>Seed equipment lookup values (from docs/inserts/EQUIPMENT_LOOKUP_INSERTS.sql)</comment>
+        <sql><![CDATA[
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Muscle Wall', 'Muscle Wall', 'LF');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Sandbags', 'Sandbags', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Polyethylene Sheeting', 'Polyethylene Sheeting', 'LF');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Wire Rope slings', 'Wire Rope slings', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Radios', 'Radios', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Cell Phones', 'Cell Phones', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Camera', 'Camera', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Lighting', 'Lighting', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Batteries', 'Batteries', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Measuring Tap', 'Measuring Tap', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Diesel', 'Diesel', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Sand', 'Sand', 'CY');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Rock', 'Rock', 'CY');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Road Base', 'Road Base', 'CY');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Trucks', 'Trucks', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Cars', 'Cars', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Shovels', 'Shovels', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Sledge Hammer', 'Sledge Hammer', 'EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('20'' Roll Off Containers', '20'' Roll Off Containers','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('40'' Roll Off Containers', '40'' Roll Off Containers','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Sandbags', 'Sandbags','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Visqueen ', 'Visqueen ','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Wood Stakes', 'Wood Stakes','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('DWR Buttons ', 'DWR Buttons ','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Twine', 'Twine','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Shovels ', 'Shovels ','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Ramps', 'Ramps','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Bobcat', 'Bobcat','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Forks', 'Forks','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Dump Trailer', 'Dump Trailer','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Light Tower', 'Light Tower','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Sanbag Machines 2 chute', 'Sanbag Machines 2 chute','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Sanbag Machines 4 chute', 'Sanbag Machines 4 chute','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Pumps, Hoses and Tools - Water pump and Trailer', 'Pumps, Hoses and Tools - Water pump and Trailer','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Pumps, Hoses and Tools - Trash pump', 'Pumps, Hoses and Tools - Trash pump','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('2'' Muscle Wall. 2X6', '2'' Muscle Wall. 2X6','LF');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('2'' Muscel Wall Corner', '2'' Muscel Wall Corner','LF');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('4'' Muscle Wall  4X6', '4'' Muscle Wall  4X6','LF');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('4'' Muscle Wall Corner', '4'' Muscle Wall Corner','LF');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('8'' Muscle Wall    8X4', '8'' Muscle Wall    8X4','LF');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('3'' Muscle Wall. 2X6', '3'' Muscle Wall. 2X6','LF');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('3'' Muscel Wall Corner', '3'' Muscel Wall Corner','LF');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Jack Box  39"x39"x30''', 'Jack Box  39"x39"x30''','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Hesco Mil 5. 2x2x10 (1)', 'Hesco Mil 5. 2x2x10 (1)','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Hesco Floodline  4x3x15 ', 'Hesco Floodline  4x3x15 ','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Cargo Nets', 'Cargo Nets','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Cargo Slings', 'Cargo Slings','EA');
+INSERT INTO SACCOUNTY_EQUIPMENT_LOOKUP (NAME, DESCRIPTION, UNIT) VALUES ('Pallet Wrapping Supplies', 'Pallet Wrapping Supplies','EA');
+
+INSERT INTO SACCOUNTY_EQ_TYPE_LOOKUP (NAME, DESCRIPTION) VALUES ('Flood Fight Material', 'Flood Fight Material');
+INSERT INTO SACCOUNTY_EQ_TYPE_LOOKUP (NAME, DESCRIPTION) VALUES ('Communication', 'Communication');
+INSERT INTO SACCOUNTY_EQ_TYPE_LOOKUP (NAME, DESCRIPTION) VALUES ('Flood Pumps', 'Flood Pumps');
+INSERT INTO SACCOUNTY_EQ_TYPE_LOOKUP (NAME, DESCRIPTION) VALUES ('Fill/Repair', 'Fill/Repair');
+INSERT INTO SACCOUNTY_EQ_TYPE_LOOKUP (NAME, DESCRIPTION) VALUES ('Vehicles', 'Vehicles');
+INSERT INTO SACCOUNTY_EQ_TYPE_LOOKUP (NAME, DESCRIPTION) VALUES ('Tools', 'Tools');
+        ]]></sql>
+        <rollback>
+            <sql><![CDATA[
+DELETE FROM SACCOUNTY_EQUIPMENT_LOOKUP WHERE NAME IN (
+'Muscle Wall','Sandbags','Polyethylene Sheeting','Wire Rope slings','Radios','Cell Phones','Camera','Lighting','Batteries','Measuring Tap','Diesel','Sand','Rock','Road Base','Trucks','Cars','Shovels','Sledge Hammer','20'' Roll Off Containers','40'' Roll Off Containers','Sandbags','Visqueen ','Wood Stakes','DWR Buttons ','Twine','Shovels ','Ramps','Bobcat','Forks','Dump Trailer','Light Tower','Sanbag Machines 2 chute','Sanbag Machines 4 chute','Pumps, Hoses and Tools - Water pump and Trailer','Pumps, Hoses and Tools - Trash pump','2'' Muscle Wall. 2X6','2'' Muscel Wall Corner','4'' Muscle Wall  4X6','4'' Muscle Wall Corner','8'' Muscle Wall    8X4','3'' Muscle Wall. 2X6','3'' Muscel Wall Corner','Jack Box  39"x39"x30''','Hesco Mil 5. 2x2x10 (1)','Hesco Floodline  4x3x15 ','Cargo Nets','Cargo Slings','Pallet Wrapping Supplies'
+);
+DELETE FROM SACCOUNTY_EQ_TYPE_LOOKUP WHERE NAME IN ('Flood Fight Material','Communication','Flood Pumps','Fill/Repair','Vehicles','Tools');
+            ]]></sql>
+        </rollback>
+    </changeSet>
+
+</databaseChangeLog>

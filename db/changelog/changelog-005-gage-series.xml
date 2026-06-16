@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <changeSet id="005-create-gage-series" author="fodss">
+        <createTable tableName="SACCOUNTY_GAGE_SERIES">
+            <column name="GAGE_SERIES_ID" type="BIGINT">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="GAGE_ID" type="BIGINT"/>
+            <column name="TS" type="TIMESTAMP"/>
+            <column name="VALUE" type="NUMBER(20,6)"/>
+        </createTable>
+        <addForeignKeyConstraint baseTableName="SACCOUNTY_GAGE_SERIES" baseColumnNames="GAGE_ID" referencedTableName="SACCOUNTY_GAGE" referencedColumnNames="GAGE_ID" constraintName="FK_GAGE_SERIES_GAGE"/>
+        <rollback>
+            <dropTable tableName="SACCOUNTY_GAGE_SERIES"/>
+        </rollback>
+    </changeSet>
+
+</databaseChangeLog>

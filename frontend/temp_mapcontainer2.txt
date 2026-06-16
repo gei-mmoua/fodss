@@ -1,0 +1,82 @@
+﻿import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/MapContainer.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=490bf07f"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+let prevRefreshReg;
+let prevRefreshSig;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  prevRefreshReg = window.$RefreshReg$;
+  prevRefreshSig = window.$RefreshSig$;
+  window.$RefreshReg$ = RefreshRuntime.getRefreshReg("C:/Code/svn/Sacramento County/SacCountyWeb/fodss/frontend/src/components/MapContainer.tsx");
+  window.$RefreshSig$ = RefreshRuntime.createSignatureFunctionForTransform;
+}
+var _s = $RefreshSig$();
+import __vite__cjsImport3_react from "/node_modules/.vite/deps/react.js?v=490bf07f"; const useEffect = __vite__cjsImport3_react["useEffect"]; const useState = __vite__cjsImport3_react["useState"]; const useCallback = __vite__cjsImport3_react["useCallback"];
+import "/node_modules/@arcgis/core/assets/esri/themes/light/main.css";
+import { WebGisMap } from "/node_modules/.vite/deps/@gei_core-react-components.js?v=490bf07f";
+import { loadDashboardConfig } from "/src/pages/map/DashboardConfig.ts";
+export default function MapContainer({
+  onFeatureClick
+}) {
+  _s();
+  const [config, setConfig] = useState(null);
+  useEffect(() => {
+    loadDashboardConfig().then(setConfig).catch(console.error);
+  }, []);
+  const handleFeatureClick = useCallback(
+    (position, feature) => {
+      if (onFeatureClick)
+        onFeatureClick(position, feature);
+    },
+    [onFeatureClick]
+  );
+  if (!config)
+    return /* @__PURE__ */ jsxDEV("div", { className: "flex items-center justify-center", children: "Loading mapâ¦" }, void 0, false, {
+      fileName: "C:/Code/svn/Sacramento County/SacCountyWeb/fodss/frontend/src/components/MapContainer.tsx",
+      lineNumber: 44,
+      columnNumber: 23
+    }, this);
+  return /* @__PURE__ */ jsxDEV(
+    WebGisMap,
+    {
+      className: "h-auto grow relative",
+      config,
+      provider: "Esri",
+      onFeatureClick: handleFeatureClick
+    },
+    void 0,
+    false,
+    {
+      fileName: "C:/Code/svn/Sacramento County/SacCountyWeb/fodss/frontend/src/components/MapContainer.tsx",
+      lineNumber: 47,
+      columnNumber: 5
+    },
+    this
+  );
+}
+_s(MapContainer, "XelLr5631gksoT+f3nOIvXWIHjM=");
+_c = MapContainer;
+var _c;
+$RefreshReg$(_c, "MapContainer");
+if (import.meta.hot && !inWebWorker) {
+  window.$RefreshReg$ = prevRefreshReg;
+  window.$RefreshSig$ = prevRefreshSig;
+}
+if (import.meta.hot && !inWebWorker) {
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("C:/Code/svn/Sacramento County/SacCountyWeb/fodss/frontend/src/components/MapContainer.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports)
+        return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("C:/Code/svn/Sacramento County/SacCountyWeb/fodss/frontend/src/components/MapContainer.tsx", currentExports, nextExports);
+      if (invalidateMessage)
+        import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJtYXBwaW5ncyI6IkFBd0JzQjs7Ozs7Ozs7Ozs7Ozs7Ozs7QUF4QnRCLFNBQWdCQSxXQUFXQyxVQUFVQyxtQkFBbUI7QUFDeEQsT0FBTztBQUNQLFNBQVNDLGlCQUFpQjtBQUUxQixTQUFTQywyQkFBMkI7QUFFcEMsd0JBQXdCQyxhQUFhO0FBQUEsRUFDbkNDO0FBR0YsR0FBRztBQUFBQyxLQUFBO0FBQ0QsUUFBTSxDQUFDQyxRQUFRQyxTQUFTLElBQUlSLFNBQThCLElBQUk7QUFFOURELFlBQVUsTUFBTTtBQUNkSSx3QkFBb0IsRUFBRU0sS0FBS0QsU0FBUyxFQUFFRSxNQUFNQyxRQUFRQyxLQUFLO0FBQUEsRUFDM0QsR0FBRyxFQUFFO0FBRUwsUUFBTUMscUJBQXFCWjtBQUFBQSxJQUN6QixDQUFDYSxVQUF1QkMsWUFBNkI7QUFDbkQsVUFBSVY7QUFBZ0JBLHVCQUFlUyxVQUFVQyxPQUFPO0FBQUEsSUFDdEQ7QUFBQSxJQUNBLENBQUNWLGNBQWM7QUFBQSxFQUNqQjtBQUVBLE1BQUksQ0FBQ0U7QUFBUSxXQUFPLHVCQUFDLFNBQUksV0FBVSxvQ0FBbUMsNEJBQWxEO0FBQUE7QUFBQTtBQUFBO0FBQUEsV0FBOEQ7QUFFbEYsU0FDRTtBQUFBLElBQUM7QUFBQTtBQUFBLE1BQ0MsV0FBVTtBQUFBLE1BQ1Y7QUFBQSxNQUNBLFVBQVM7QUFBQSxNQUNULGdCQUFnQk07QUFBQUE7QUFBQUEsSUFKbEI7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBLEVBSXFDO0FBR3pDO0FBQUNQLEdBNUJ1QkYsY0FBWTtBQUFBLEtBQVpBO0FBQVksSUFBQVk7QUFBQSxhQUFBQSxJQUFBIiwibmFtZXMiOlsidXNlRWZmZWN0IiwidXNlU3RhdGUiLCJ1c2VDYWxsYmFjayIsIldlYkdpc01hcCIsImxvYWREYXNoYm9hcmRDb25maWciLCJNYXBDb250YWluZXIiLCJvbkZlYXR1cmVDbGljayIsIl9zIiwiY29uZmlnIiwic2V0Q29uZmlnIiwidGhlbiIsImNhdGNoIiwiY29uc29sZSIsImVycm9yIiwiaGFuZGxlRmVhdHVyZUNsaWNrIiwicG9zaXRpb24iLCJmZWF0dXJlIiwiX2MiXSwic291cmNlcyI6WyJNYXBDb250YWluZXIudHN4Il0sInNvdXJjZXNDb250ZW50IjpbImltcG9ydCBSZWFjdCwgeyB1c2VFZmZlY3QsIHVzZVN0YXRlLCB1c2VDYWxsYmFjayB9IGZyb20gJ3JlYWN0J1xyXG5pbXBvcnQgJ0BhcmNnaXMvY29yZS9hc3NldHMvZXNyaS90aGVtZXMvbGlnaHQvbWFpbi5jc3MnXHJcbmltcG9ydCB7IFdlYkdpc01hcCB9IGZyb20gJ0BnZWkvY29yZS1yZWFjdC1jb21wb25lbnRzJ1xyXG5pbXBvcnQgeyBXZWJHaXNDb25maWcsIElGZWF0dXJlLCBNYXBQb3NpdGlvbiB9IGZyb20gJ0B3ZWJnaXMvd2ViZ2lzLWNvcmUnXHJcbmltcG9ydCB7IGxvYWREYXNoYm9hcmRDb25maWcgfSBmcm9tICcuLi9wYWdlcy9tYXAvRGFzaGJvYXJkQ29uZmlnJ1xyXG5cclxuZXhwb3J0IGRlZmF1bHQgZnVuY3Rpb24gTWFwQ29udGFpbmVyKHtcclxuICBvbkZlYXR1cmVDbGljayxcclxufToge1xyXG4gIG9uRmVhdHVyZUNsaWNrPzogKHBvc2l0aW9uOiBNYXBQb3NpdGlvbiwgZmVhdHVyZTogSUZlYXR1cmUgfCBudWxsKSA9PiB2b2lkXHJcbn0pIHtcclxuICBjb25zdCBbY29uZmlnLCBzZXRDb25maWddID0gdXNlU3RhdGU8V2ViR2lzQ29uZmlnIHwgbnVsbD4obnVsbClcclxuXHJcbiAgdXNlRWZmZWN0KCgpID0+IHtcclxuICAgIGxvYWREYXNoYm9hcmRDb25maWcoKS50aGVuKHNldENvbmZpZykuY2F0Y2goY29uc29sZS5lcnJvcilcclxuICB9LCBbXSlcclxuXHJcbiAgY29uc3QgaGFuZGxlRmVhdHVyZUNsaWNrID0gdXNlQ2FsbGJhY2soXHJcbiAgICAocG9zaXRpb246IE1hcFBvc2l0aW9uLCBmZWF0dXJlOiBJRmVhdHVyZSB8IG51bGwpID0+IHtcclxuICAgICAgaWYgKG9uRmVhdHVyZUNsaWNrKSBvbkZlYXR1cmVDbGljayhwb3NpdGlvbiwgZmVhdHVyZSlcclxuICAgIH0sXHJcbiAgICBbb25GZWF0dXJlQ2xpY2tdLFxyXG4gIClcclxuXHJcbiAgaWYgKCFjb25maWcpIHJldHVybiA8ZGl2IGNsYXNzTmFtZT1cImZsZXggaXRlbXMtY2VudGVyIGp1c3RpZnktY2VudGVyXCI+TG9hZGluZyBtYXDigKY8L2Rpdj5cclxuXHJcbiAgcmV0dXJuIChcclxuICAgIDxXZWJHaXNNYXBcclxuICAgICAgY2xhc3NOYW1lPVwiaC1hdXRvIGdyb3cgcmVsYXRpdmVcIlxyXG4gICAgICBjb25maWc9e2NvbmZpZ31cclxuICAgICAgcHJvdmlkZXI9XCJFc3JpXCJcclxuICAgICAgb25GZWF0dXJlQ2xpY2s9e2hhbmRsZUZlYXR1cmVDbGlja31cclxuICAgIC8+XHJcbiAgKVxyXG59XHJcbiJdLCJmaWxlIjoiQzovQ29kZS9zdm4vU2FjcmFtZW50byBDb3VudHkvU2FjQ291bnR5V2ViL2ZvZHNzL2Zyb250ZW5kL3NyYy9jb21wb25lbnRzL01hcENvbnRhaW5lci50c3gifQ==
